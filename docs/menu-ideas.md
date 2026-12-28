@@ -201,3 +201,4 @@ Dishes we could add to the menu.
 - **Veggie wrap** (with fresh juice) for breakfast
 - **Gomen** (with fresh juice) for breakfast
 - **Ice cream sundae** (vegetarian) for breakfast
+- **Omelette** (with fresh juice) for lunch
