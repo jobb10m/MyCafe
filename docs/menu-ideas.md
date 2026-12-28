@@ -270,3 +270,4 @@ Dishes we could add to the menu.
 - **Spris** (weekend special) for dinner
 - **Kategna** (vegetarian) for breakfast
 - **Chechebsa** (kids portion) for breakfast
+- **Sambusa** (spicy) for breakfast
