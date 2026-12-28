@@ -198,3 +198,4 @@ Dishes we could add to the menu.
 - **Baklava** (vegetarian) for breakfast
 - **Fruit salad** (kids portion) for breakfast
 - **Avocado juice** (weekend special) for dinner
+- **Veggie wrap** (with fresh juice) for breakfast
