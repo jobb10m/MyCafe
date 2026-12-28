@@ -196,3 +196,4 @@ Dishes we could add to the menu.
 - **Special burger** (vegetarian) for lunch
 - **Chechebsa** (spicy) for lunch
 - **Baklava** (vegetarian) for breakfast
+- **Fruit salad** (kids portion) for breakfast
