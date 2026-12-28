@@ -266,3 +266,4 @@ Dishes we could add to the menu.
 - **Doro wat** (with fresh juice) for dinner
 - **Cheesecake** (weekend special) for lunch
 - **Ful medames** (large portion) for dinner
+- **Mango juice** (kids portion) for breakfast
