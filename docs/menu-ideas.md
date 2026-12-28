@@ -256,3 +256,4 @@ Dishes we could add to the menu.
 - **Injera firfir** (with side salad) for lunch
 - **Doro wat** (with side salad) for dinner
 - **Veggie wrap** (spicy) for breakfast
+- **French toast** (with fresh juice) for dinner
