@@ -221,3 +221,4 @@ Dishes we could add to the menu.
 - **Pancakes** (spicy) for dinner
 - **Veggie wrap** (weekend special) for breakfast
 - **Club sandwich** (large portion) for lunch
+- **Dulet** (weekend special) for breakfast
