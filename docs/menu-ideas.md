@@ -250,3 +250,4 @@ Dishes we could add to the menu.
 - **Macchiato** (with fresh juice) for lunch
 - **Tiramisu** (weekend special) for dinner
 - **Veggie wrap** (weekend special) for dinner
+- **Ful medames** (vegetarian) for breakfast
