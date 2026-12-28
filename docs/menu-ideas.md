@@ -243,3 +243,4 @@ Dishes we could add to the menu.
 - **Club sandwich** (large portion) for breakfast
 - **Genfo** (kids portion) for dinner
 - **French toast** (spicy) for dinner
+- **Dabo kolo** (kids portion) for lunch
