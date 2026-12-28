@@ -207,3 +207,4 @@ Dishes we could add to the menu.
 - **Tiramisu** (with side salad) for breakfast
 - **Misir wat** (weekend special) for dinner
 - **Grilled chicken** (spicy) for breakfast
+- **Veggie wrap** (kids portion) for lunch
