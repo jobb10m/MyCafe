@@ -212,3 +212,4 @@ Dishes we could add to the menu.
 - **Avocado juice** (with fresh juice) for breakfast
 - **Sambusa** (vegetarian) for dinner
 - **Doro wat** (with fresh juice) for lunch
+- **Ful medames** (weekend special) for breakfast
