@@ -199,3 +199,4 @@ Dishes we could add to the menu.
 - **Fruit salad** (kids portion) for breakfast
 - **Avocado juice** (weekend special) for dinner
 - **Veggie wrap** (with fresh juice) for breakfast
+- **Gomen** (with fresh juice) for breakfast
