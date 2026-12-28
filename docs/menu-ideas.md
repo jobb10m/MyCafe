@@ -216,3 +216,4 @@ Dishes we could add to the menu.
 - **Spiced tea** (kids portion) for dinner
 - **Shiro tegabino** (vegetarian) for dinner
 - **Grilled chicken** (with fresh juice) for dinner
+- **Gomen** (with side salad) for dinner
