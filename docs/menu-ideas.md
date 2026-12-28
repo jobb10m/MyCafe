@@ -190,3 +190,4 @@ Dishes we could add to the menu.
 - **French toast** (with side salad) for breakfast
 - **Spris** (kids portion) for breakfast
 - **Cheesecake** (with fresh juice) for lunch
+- **Atkilt wat** (weekend special) for dinner
