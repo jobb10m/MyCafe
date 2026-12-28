@@ -219,3 +219,4 @@ Dishes we could add to the menu.
 - **Gomen** (with side salad) for dinner
 - **Grilled chicken** (with fresh juice) for breakfast
 - **Pancakes** (spicy) for dinner
+- **Veggie wrap** (weekend special) for breakfast
