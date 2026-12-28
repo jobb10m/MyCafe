@@ -247,3 +247,4 @@ Dishes we could add to the menu.
 - **Buna** (vegetarian) for lunch
 - **Injera firfir** (with fresh juice) for breakfast
 - **Quanta firfir** (with fresh juice) for dinner
+- **Macchiato** (with fresh juice) for lunch
