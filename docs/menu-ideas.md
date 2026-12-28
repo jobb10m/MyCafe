@@ -232,3 +232,4 @@ Dishes we could add to the menu.
 - **Tiramisu** (with side salad) for dinner
 - **Ful medames** (with side salad) for dinner
 - **Special burger** (with fresh juice) for breakfast
+- **Pancakes** (vegetarian) for dinner
