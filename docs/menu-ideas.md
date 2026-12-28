@@ -240,3 +240,4 @@ Dishes we could add to the menu.
 - **Ice cream sundae** (weekend special) for lunch
 - **Spiced tea** (kids portion) for breakfast
 - **Cheesecake** (with fresh juice) for breakfast
+- **Club sandwich** (large portion) for breakfast
