@@ -265,3 +265,4 @@ Dishes we could add to the menu.
 - **Chechebsa** (kids portion) for lunch
 - **Doro wat** (with fresh juice) for dinner
 - **Cheesecake** (weekend special) for lunch
+- **Ful medames** (large portion) for dinner
