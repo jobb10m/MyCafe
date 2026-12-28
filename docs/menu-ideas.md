@@ -194,3 +194,4 @@ Dishes we could add to the menu.
 - **Kitfo** (kids portion) for lunch
 - **Spiced tea** (with side salad) for dinner
 - **Special burger** (vegetarian) for lunch
+- **Chechebsa** (spicy) for lunch
