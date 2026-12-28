@@ -217,3 +217,4 @@ Dishes we could add to the menu.
 - **Shiro tegabino** (vegetarian) for dinner
 - **Grilled chicken** (with fresh juice) for dinner
 - **Gomen** (with side salad) for dinner
+- **Grilled chicken** (with fresh juice) for breakfast
