@@ -220,3 +220,4 @@ Dishes we could add to the menu.
 - **Grilled chicken** (with fresh juice) for breakfast
 - **Pancakes** (spicy) for dinner
 - **Veggie wrap** (weekend special) for breakfast
+- **Club sandwich** (large portion) for lunch
