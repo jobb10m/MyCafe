@@ -275,3 +275,4 @@ Dishes we could add to the menu.
 - **Dulet** (vegetarian) for breakfast
 - **Kitfo** (with fresh juice) for breakfast
 - **Buna** (with fresh juice) for breakfast
+- **Fish goulash** (with fresh juice) for dinner
