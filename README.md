@@ -2,7 +2,7 @@
 
 A responsive cafe menu website with breakfast, lunch and dinner tabs, customer accounts and an admin dashboard for editing the menu.
 
-Built on the free [Restoran](https://htmlcodex.com/bootstrap-restaurant-template) Bootstrap template by HTML Codex.
+Built on the Bootstrap template by HTML Codex.
 
 ## Features
 
