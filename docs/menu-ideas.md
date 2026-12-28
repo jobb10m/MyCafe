@@ -187,3 +187,4 @@ Dishes we could add to the menu.
 - **Spris** (with fresh juice) for breakfast
 - **Macchiato** (weekend special) for breakfast
 - **Baklava** (kids portion) for lunch
+- **French toast** (with side salad) for breakfast
