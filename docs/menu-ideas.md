@@ -200,3 +200,4 @@ Dishes we could add to the menu.
 - **Avocado juice** (weekend special) for dinner
 - **Veggie wrap** (with fresh juice) for breakfast
 - **Gomen** (with fresh juice) for breakfast
+- **Ice cream sundae** (vegetarian) for breakfast
