@@ -230,3 +230,4 @@ Dishes we could add to the menu.
 - **Dulet** (spicy) for breakfast
 - **Buna** (with side salad) for breakfast
 - **Tiramisu** (with side salad) for dinner
+- **Ful medames** (with side salad) for dinner
