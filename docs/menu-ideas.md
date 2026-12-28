@@ -245,3 +245,4 @@ Dishes we could add to the menu.
 - **French toast** (spicy) for dinner
 - **Dabo kolo** (kids portion) for lunch
 - **Buna** (vegetarian) for lunch
+- **Injera firfir** (with fresh juice) for breakfast
