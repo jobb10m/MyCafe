@@ -244,3 +244,4 @@ Dishes we could add to the menu.
 - **Genfo** (kids portion) for dinner
 - **French toast** (spicy) for dinner
 - **Dabo kolo** (kids portion) for lunch
+- **Buna** (vegetarian) for lunch
