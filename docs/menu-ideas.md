@@ -235,3 +235,4 @@ Dishes we could add to the menu.
 - **Pancakes** (vegetarian) for dinner
 - **Ful medames** (with side salad) for lunch
 - **Gomen** (kids portion) for dinner
+- **Fruit salad** (with fresh juice) for lunch
