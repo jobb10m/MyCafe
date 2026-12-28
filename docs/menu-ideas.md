@@ -261,3 +261,4 @@ Dishes we could add to the menu.
 - **Kategna** (spicy) for lunch
 - **Pancakes** (with fresh juice) for breakfast
 - **Macchiato** (vegetarian) for dinner
+- **Tibs** (spicy) for dinner
