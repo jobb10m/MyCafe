@@ -254,3 +254,4 @@ Dishes we could add to the menu.
 - **Ice cream sundae** (with fresh juice) for breakfast
 - **Injera firfir** (with fresh juice) for lunch
 - **Injera firfir** (with side salad) for lunch
+- **Doro wat** (with side salad) for dinner
