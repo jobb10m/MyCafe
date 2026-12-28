@@ -241,3 +241,4 @@ Dishes we could add to the menu.
 - **Spiced tea** (kids portion) for breakfast
 - **Cheesecake** (with fresh juice) for breakfast
 - **Club sandwich** (large portion) for breakfast
+- **Genfo** (kids portion) for dinner
