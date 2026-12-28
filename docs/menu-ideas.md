@@ -242,3 +242,4 @@ Dishes we could add to the menu.
 - **Cheesecake** (with fresh juice) for breakfast
 - **Club sandwich** (large portion) for breakfast
 - **Genfo** (kids portion) for dinner
+- **French toast** (spicy) for dinner
