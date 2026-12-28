@@ -211,3 +211,4 @@ Dishes we could add to the menu.
 - **Mango juice** (vegetarian) for lunch
 - **Avocado juice** (with fresh juice) for breakfast
 - **Sambusa** (vegetarian) for dinner
+- **Doro wat** (with fresh juice) for lunch
