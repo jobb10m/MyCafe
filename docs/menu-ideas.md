@@ -189,3 +189,4 @@ Dishes we could add to the menu.
 - **Baklava** (kids portion) for lunch
 - **French toast** (with side salad) for breakfast
 - **Spris** (kids portion) for breakfast
+- **Cheesecake** (with fresh juice) for lunch
