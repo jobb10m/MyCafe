@@ -271,3 +271,4 @@ Dishes we could add to the menu.
 - **Kategna** (vegetarian) for breakfast
 - **Chechebsa** (kids portion) for breakfast
 - **Sambusa** (spicy) for breakfast
+- **Atkilt wat** (spicy) for lunch
