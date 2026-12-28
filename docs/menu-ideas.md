@@ -274,3 +274,4 @@ Dishes we could add to the menu.
 - **Atkilt wat** (spicy) for lunch
 - **Dulet** (vegetarian) for breakfast
 - **Kitfo** (with fresh juice) for breakfast
+- **Buna** (with fresh juice) for breakfast
