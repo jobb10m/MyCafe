@@ -249,3 +249,4 @@ Dishes we could add to the menu.
 - **Quanta firfir** (with fresh juice) for dinner
 - **Macchiato** (with fresh juice) for lunch
 - **Tiramisu** (weekend special) for dinner
+- **Veggie wrap** (weekend special) for dinner
