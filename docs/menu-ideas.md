@@ -202,3 +202,4 @@ Dishes we could add to the menu.
 - **Gomen** (with fresh juice) for breakfast
 - **Ice cream sundae** (vegetarian) for breakfast
 - **Omelette** (with fresh juice) for lunch
+- **Doro wat** (weekend special) for breakfast
