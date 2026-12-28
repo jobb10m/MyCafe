@@ -215,3 +215,4 @@ Dishes we could add to the menu.
 - **Ful medames** (weekend special) for breakfast
 - **Spiced tea** (kids portion) for dinner
 - **Shiro tegabino** (vegetarian) for dinner
+- **Grilled chicken** (with fresh juice) for dinner
