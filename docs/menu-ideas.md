@@ -222,3 +222,4 @@ Dishes we could add to the menu.
 - **Veggie wrap** (weekend special) for breakfast
 - **Club sandwich** (large portion) for lunch
 - **Dulet** (weekend special) for breakfast
+- **Tibs** (weekend special) for lunch
