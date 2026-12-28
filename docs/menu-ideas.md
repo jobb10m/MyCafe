@@ -236,3 +236,4 @@ Dishes we could add to the menu.
 - **Ful medames** (with side salad) for lunch
 - **Gomen** (kids portion) for dinner
 - **Fruit salad** (with fresh juice) for lunch
+- **Cheesecake** (large portion) for breakfast
