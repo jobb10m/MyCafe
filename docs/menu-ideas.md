@@ -223,3 +223,4 @@ Dishes we could add to the menu.
 - **Club sandwich** (large portion) for lunch
 - **Dulet** (weekend special) for breakfast
 - **Tibs** (weekend special) for lunch
+- **Doro wat** (large portion) for dinner
