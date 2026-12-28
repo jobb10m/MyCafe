@@ -248,3 +248,4 @@ Dishes we could add to the menu.
 - **Injera firfir** (with fresh juice) for breakfast
 - **Quanta firfir** (with fresh juice) for dinner
 - **Macchiato** (with fresh juice) for lunch
+- **Tiramisu** (weekend special) for dinner
