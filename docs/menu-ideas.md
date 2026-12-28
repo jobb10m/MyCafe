@@ -224,3 +224,4 @@ Dishes we could add to the menu.
 - **Dulet** (weekend special) for breakfast
 - **Tibs** (weekend special) for lunch
 - **Doro wat** (large portion) for dinner
+- **Pasta arrabbiata** (kids portion) for dinner
