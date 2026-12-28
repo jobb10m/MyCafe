@@ -214,3 +214,4 @@ Dishes we could add to the menu.
 - **Doro wat** (with fresh juice) for lunch
 - **Ful medames** (weekend special) for breakfast
 - **Spiced tea** (kids portion) for dinner
+- **Shiro tegabino** (vegetarian) for dinner
