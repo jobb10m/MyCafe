@@ -205,3 +205,4 @@ Dishes we could add to the menu.
 - **Doro wat** (weekend special) for breakfast
 - **Dabo kolo** (vegetarian) for dinner
 - **Tiramisu** (with side salad) for breakfast
+- **Misir wat** (weekend special) for dinner
