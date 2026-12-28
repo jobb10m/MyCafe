@@ -234,3 +234,4 @@ Dishes we could add to the menu.
 - **Special burger** (with fresh juice) for breakfast
 - **Pancakes** (vegetarian) for dinner
 - **Ful medames** (with side salad) for lunch
+- **Gomen** (kids portion) for dinner
