@@ -206,3 +206,4 @@ Dishes we could add to the menu.
 - **Dabo kolo** (vegetarian) for dinner
 - **Tiramisu** (with side salad) for breakfast
 - **Misir wat** (weekend special) for dinner
+- **Grilled chicken** (spicy) for breakfast
