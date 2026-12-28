@@ -204,3 +204,4 @@ Dishes we could add to the menu.
 - **Omelette** (with fresh juice) for lunch
 - **Doro wat** (weekend special) for breakfast
 - **Dabo kolo** (vegetarian) for dinner
+- **Tiramisu** (with side salad) for breakfast
