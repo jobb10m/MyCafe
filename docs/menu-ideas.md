@@ -225,3 +225,4 @@ Dishes we could add to the menu.
 - **Tibs** (weekend special) for lunch
 - **Doro wat** (large portion) for dinner
 - **Pasta arrabbiata** (kids portion) for dinner
+- **Pancakes** (with side salad) for breakfast
