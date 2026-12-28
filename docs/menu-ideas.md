@@ -262,3 +262,4 @@ Dishes we could add to the menu.
 - **Pancakes** (with fresh juice) for breakfast
 - **Macchiato** (vegetarian) for dinner
 - **Tibs** (spicy) for dinner
+- **Chechebsa** (kids portion) for lunch
