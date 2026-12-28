@@ -209,3 +209,4 @@ Dishes we could add to the menu.
 - **Grilled chicken** (spicy) for breakfast
 - **Veggie wrap** (kids portion) for lunch
 - **Mango juice** (vegetarian) for lunch
+- **Avocado juice** (with fresh juice) for breakfast
