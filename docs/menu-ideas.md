@@ -185,3 +185,4 @@ Dishes we could add to the menu.
 - **Shiro tegabino** (vegetarian) for lunch
 - **Macchiato** (weekend special) for lunch
 - **Spris** (with fresh juice) for breakfast
+- **Macchiato** (weekend special) for breakfast
