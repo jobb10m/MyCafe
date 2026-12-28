@@ -246,3 +246,4 @@ Dishes we could add to the menu.
 - **Dabo kolo** (kids portion) for lunch
 - **Buna** (vegetarian) for lunch
 - **Injera firfir** (with fresh juice) for breakfast
+- **Quanta firfir** (with fresh juice) for dinner
