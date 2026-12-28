@@ -259,3 +259,4 @@ Dishes we could add to the menu.
 - **French toast** (with fresh juice) for dinner
 - **Fish goulash** (large portion) for breakfast
 - **Kategna** (spicy) for lunch
+- **Pancakes** (with fresh juice) for breakfast
