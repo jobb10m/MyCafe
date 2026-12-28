@@ -267,3 +267,4 @@ Dishes we could add to the menu.
 - **Cheesecake** (weekend special) for lunch
 - **Ful medames** (large portion) for dinner
 - **Mango juice** (kids portion) for breakfast
+- **Spris** (weekend special) for dinner
