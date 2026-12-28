@@ -231,3 +231,4 @@ Dishes we could add to the menu.
 - **Buna** (with side salad) for breakfast
 - **Tiramisu** (with side salad) for dinner
 - **Ful medames** (with side salad) for dinner
+- **Special burger** (with fresh juice) for breakfast
