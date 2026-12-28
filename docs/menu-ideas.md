@@ -253,3 +253,4 @@ Dishes we could add to the menu.
 - **Ful medames** (vegetarian) for breakfast
 - **Ice cream sundae** (with fresh juice) for breakfast
 - **Injera firfir** (with fresh juice) for lunch
+- **Injera firfir** (with side salad) for lunch
