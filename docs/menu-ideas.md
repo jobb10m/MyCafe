@@ -191,3 +191,4 @@ Dishes we could add to the menu.
 - **Spris** (kids portion) for breakfast
 - **Cheesecake** (with fresh juice) for lunch
 - **Atkilt wat** (weekend special) for dinner
+- **Kitfo** (kids portion) for lunch
