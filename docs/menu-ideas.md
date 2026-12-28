@@ -186,3 +186,4 @@ Dishes we could add to the menu.
 - **Macchiato** (weekend special) for lunch
 - **Spris** (with fresh juice) for breakfast
 - **Macchiato** (weekend special) for breakfast
+- **Baklava** (kids portion) for lunch
