@@ -273,3 +273,4 @@ Dishes we could add to the menu.
 - **Sambusa** (spicy) for breakfast
 - **Atkilt wat** (spicy) for lunch
 - **Dulet** (vegetarian) for breakfast
+- **Kitfo** (with fresh juice) for breakfast
