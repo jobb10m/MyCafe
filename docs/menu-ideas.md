@@ -203,3 +203,4 @@ Dishes we could add to the menu.
 - **Ice cream sundae** (vegetarian) for breakfast
 - **Omelette** (with fresh juice) for lunch
 - **Doro wat** (weekend special) for breakfast
+- **Dabo kolo** (vegetarian) for dinner
