@@ -237,3 +237,4 @@ Dishes we could add to the menu.
 - **Gomen** (kids portion) for dinner
 - **Fruit salad** (with fresh juice) for lunch
 - **Cheesecake** (large portion) for breakfast
+- **Ice cream sundae** (weekend special) for lunch
