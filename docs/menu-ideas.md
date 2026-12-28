@@ -272,3 +272,4 @@ Dishes we could add to the menu.
 - **Chechebsa** (kids portion) for breakfast
 - **Sambusa** (spicy) for breakfast
 - **Atkilt wat** (spicy) for lunch
+- **Dulet** (vegetarian) for breakfast
