@@ -257,3 +257,4 @@ Dishes we could add to the menu.
 - **Doro wat** (with side salad) for dinner
 - **Veggie wrap** (spicy) for breakfast
 - **French toast** (with fresh juice) for dinner
+- **Fish goulash** (large portion) for breakfast
