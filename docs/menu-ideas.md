@@ -218,3 +218,4 @@ Dishes we could add to the menu.
 - **Grilled chicken** (with fresh juice) for dinner
 - **Gomen** (with side salad) for dinner
 - **Grilled chicken** (with fresh juice) for breakfast
+- **Pancakes** (spicy) for dinner
