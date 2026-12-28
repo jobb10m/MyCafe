@@ -263,3 +263,4 @@ Dishes we could add to the menu.
 - **Macchiato** (vegetarian) for dinner
 - **Tibs** (spicy) for dinner
 - **Chechebsa** (kids portion) for lunch
+- **Doro wat** (with fresh juice) for dinner
