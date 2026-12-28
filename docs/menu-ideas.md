@@ -213,3 +213,4 @@ Dishes we could add to the menu.
 - **Sambusa** (vegetarian) for dinner
 - **Doro wat** (with fresh juice) for lunch
 - **Ful medames** (weekend special) for breakfast
+- **Spiced tea** (kids portion) for dinner
