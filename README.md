@@ -2,7 +2,7 @@
 
 A responsive cafe menu website with breakfast, lunch and dinner tabs, customer accounts and an admin dashboard for editing the menu.
 
-Built on the Bootstrap template by HTML Codex.
+# Author Eyob Tigistu
 
 ## Features
 
@@ -21,7 +21,6 @@ cp .env.example .env      # on Windows: copy .env.example .env
 npm start
 ```
 
-Open http://localhost:3000.
 
 To get an admin account, set `ADMIN_EMAIL` and `ADMIN_PASSWORD` (at least 12 characters) in `.env` before the first start. Then log in and open **Admin** in the navbar.
 
