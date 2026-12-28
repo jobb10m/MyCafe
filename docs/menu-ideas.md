@@ -227,3 +227,4 @@ Dishes we could add to the menu.
 - **Pasta arrabbiata** (kids portion) for dinner
 - **Pancakes** (with side salad) for breakfast
 - **Pasta arrabbiata** (weekend special) for breakfast
+- **Dulet** (spicy) for breakfast
