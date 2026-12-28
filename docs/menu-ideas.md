@@ -195,3 +195,4 @@ Dishes we could add to the menu.
 - **Spiced tea** (with side salad) for dinner
 - **Special burger** (vegetarian) for lunch
 - **Chechebsa** (spicy) for lunch
+- **Baklava** (vegetarian) for breakfast
