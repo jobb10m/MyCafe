@@ -252,3 +252,4 @@ Dishes we could add to the menu.
 - **Veggie wrap** (weekend special) for dinner
 - **Ful medames** (vegetarian) for breakfast
 - **Ice cream sundae** (with fresh juice) for breakfast
+- **Injera firfir** (with fresh juice) for lunch
