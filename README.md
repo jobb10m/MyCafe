@@ -22,8 +22,6 @@ npm start
 ```
 
 
-To get an admin account, set `ADMIN_EMAIL` and `ADMIN_PASSWORD` (at least 12 characters) in `.env` before the first start. Then log in and open **Admin** in the navbar.
-
 ## Configuration
 
 | Variable | Purpose |
