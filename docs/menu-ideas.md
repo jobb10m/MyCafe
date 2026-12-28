@@ -268,3 +268,4 @@ Dishes we could add to the menu.
 - **Ful medames** (large portion) for dinner
 - **Mango juice** (kids portion) for breakfast
 - **Spris** (weekend special) for dinner
+- **Kategna** (vegetarian) for breakfast
