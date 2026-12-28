@@ -193,3 +193,4 @@ Dishes we could add to the menu.
 - **Atkilt wat** (weekend special) for dinner
 - **Kitfo** (kids portion) for lunch
 - **Spiced tea** (with side salad) for dinner
+- **Special burger** (vegetarian) for lunch
