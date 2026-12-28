@@ -192,3 +192,4 @@ Dishes we could add to the menu.
 - **Cheesecake** (with fresh juice) for lunch
 - **Atkilt wat** (weekend special) for dinner
 - **Kitfo** (kids portion) for lunch
+- **Spiced tea** (with side salad) for dinner
