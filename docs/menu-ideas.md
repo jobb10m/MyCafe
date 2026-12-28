@@ -208,3 +208,4 @@ Dishes we could add to the menu.
 - **Misir wat** (weekend special) for dinner
 - **Grilled chicken** (spicy) for breakfast
 - **Veggie wrap** (kids portion) for lunch
+- **Mango juice** (vegetarian) for lunch
