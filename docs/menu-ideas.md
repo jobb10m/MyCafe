@@ -260,3 +260,4 @@ Dishes we could add to the menu.
 - **Fish goulash** (large portion) for breakfast
 - **Kategna** (spicy) for lunch
 - **Pancakes** (with fresh juice) for breakfast
+- **Macchiato** (vegetarian) for dinner
