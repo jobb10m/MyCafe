@@ -197,3 +197,4 @@ Dishes we could add to the menu.
 - **Chechebsa** (spicy) for lunch
 - **Baklava** (vegetarian) for breakfast
 - **Fruit salad** (kids portion) for breakfast
+- **Avocado juice** (weekend special) for dinner
